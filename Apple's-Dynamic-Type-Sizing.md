@@ -33,7 +33,7 @@ Create a xib the usual way and make sure your UITableViewController or UIViewCon
 
 Now open up your xib storyboard and take a deep breath. Turn off the distractions. You need to concentrate!
 
-Let's say you have 3 labels you want to be responsive to Dynamic Type. If the font is large the height of each label grows to accommodate the text. It wraps to multiple lines and grows the height of cell to accommodate each of the labels. Very nice!
+Let's say you have 3 labels you want to be responsive to Dynamic Type. If the font is large the height of each label grows to accommodate the text. It wraps to multiple lines and independently grows the height of each cell to accommodate each of the labels. Very nice!
 
 The goal is not to have fixed widths or heights but to pin all the labels to the cell walls such that iOS can layout the cell and resize it based on your constraints. It's really important to understand that to make Dynamic Type work you need 100% pinning: top, bottom, left, and right. And no conflicting constraints! Mining this little nugget of knowledge is what flummox me for a couple of hours until I slept on it and awoke inspired!
 
