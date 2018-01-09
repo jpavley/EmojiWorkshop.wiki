@@ -1,4 +1,4 @@
-I found this really hard. But given that I have older eyes and resolving small text is getting more difficult for me (and million of iOS users) keep the text readable and responsive to accessibility settings was super important to me. The hard part is not the coding! The hard part is constraints and debugging constraints!
+I found this really hard. But given that I have older eyes. Resolving small text is getting more difficult for me (and million of iOS users). So keeping the text readable and responsive to accessibility settings is super important to me. The hard part is not the coding! The hard part is constraints and debugging constraints!
 
 # Here's How to Support iOS 11 Dynamic Type for UITableViews
 
