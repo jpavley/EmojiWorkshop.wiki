@@ -43,14 +43,13 @@ But there is more that just proper pinning and construction of constraints! Ther
 2. For each label set the following attributes:
    - **Font** to a Text Style like Headline, Caption 1, or Footnote. Don't hardcode to a font and size!
    - Check **Dynamic Type** (Automatically Adjust Fonts). Note to Apple: This is all you should have to do! In the
-     next update to Xcode please empower this little checkbox to set all the settings for us. Semi support of 
+     next update to Xcode please empower this little checkbox to set all the settings for us. Semi-support of 
      Dynamic Type makes no sense!
    - Set the number of **Lines** to 0.
-3. Now add your constraints. I recommend all pins! Think like automated layout engine! Work from one corner, like top-left down to the opposite corner, like bottom-right!
+3. Now add your constraints. I recommend all pins! Think like an automated layout engine! Work from one corner, top-left, down to the opposite corner, bottom-right!
    - Pin the first label to the left, top, and right of the cell
    - Pin the second label to the left of the cell, to the cell above it, to the right of the cell.
    - Pin the third label as you did the second.
-   - Also pn the third label to the bottom of the cell wall. (This is critical! You have created a logical circuit
-     that the layout engine can follow without ambiguity.)
+   - Also pin the third, and last, label to the bottom of the cell wall. (This is critical! You have created a logical circuit that the layout engine can follow without ambiguity.)
 
-Now run your app, play with the accessibilities settings and either do a victory dance or start pouring on Stack Overflow looking for answers. (Just make sure you set every little detail correctly, made a logical circuit of constraints, and have no conflicts and you should be good.) 
+Now run your app, play with the accessibilities settings and either do a victory dance or start pouring over Stack Overflow looking for answers. (Just make sure you set every little detail correctly, made a logical circuit of constraints, and have no conflicts and you should be good.) 
