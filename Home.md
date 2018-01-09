@@ -6,4 +6,4 @@ EmojiWorkshop is an emoji search engine.
 
 # Lessions Learned
 
-- Apple's dynamic type sizing
+- [iOS 11 Dynamic Type for UITableView](https://github.com/jpavley/EmojiWorkshop/wiki/Apple's-Dynamic-Type-Sizing)
